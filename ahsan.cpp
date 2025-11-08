@@ -12,5 +12,9 @@ int main(){
     cout << "makasih sayang.";
   }
 
+  string rehan;
+  cout << "apakah kamu sayang rehan :";
+  cin >> rehan;
 
+return 0;
 }
